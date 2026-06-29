@@ -1,0 +1,566 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		19DC5817D94C98E0067B5979 /* StudioView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04608D1700C0BE1B6C140708 /* StudioView.swift */; };
+		29BAB25C95490423589AD571 /* Palette.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F86F019715931F7BD796E86 /* Palette.swift */; };
+		2E0F8C92C74DFFFBABECE408 /* LeContreJourTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7C1410E3E42C5A6044686E0 /* LeContreJourTests.swift */; };
+		33781A7222EAA6DEC3E9864D /* DepthSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FEF54F8BF31A220664664CF /* DepthSource.swift */; };
+		3AC4A80212A458BEDBC5A29F /* SpectralAnalyzer.swift in Sources */ = {isa = PBXBuildFile; fileRef = D60439A2211C3C2A88A85758 /* SpectralAnalyzer.swift */; };
+		3D452BFD4B75CE1BFD51BEA2 /* PreviewMetalView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EE5413C2433085A3642FC0A /* PreviewMetalView.swift */; };
+		42DC7A981E593C76E81FE14C /* Log.swift in Sources */ = {isa = PBXBuildFile; fileRef = E478D4CB240BA701EB926D11 /* Log.swift */; };
+		5A8FB1BBC0FFF32B1C841831 /* Sample in Resources */ = {isa = PBXBuildFile; fileRef = 2BBB4C6A0149AF0AE39EFFE3 /* Sample */; };
+		5D5378ECFBBFECFC7C7A43C4 /* BedSynth.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5B7EDA78D672DD80F152E92 /* BedSynth.swift */; };
+		7047837D0A35F22D4922872A /* LeContreJourApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1628FBC25D95DB6B0DA7D43 /* LeContreJourApp.swift */; };
+		78299EC9686461AC8DA36465 /* VideoFile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51F5918A214AC76805009C32 /* VideoFile.swift */; };
+		7AD14E65229C734B52AC3D89 /* CinematicVideoSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE4B0DB93D598B3FBE338D7E /* CinematicVideoSource.swift */; };
+		8587F9897C3A76A532F7CA56 /* ControlsPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 349B64992A16923CAE9E2B9E /* ControlsPanel.swift */; };
+		85A6150DB09227E644ABA225 /* DepthFrame.swift in Sources */ = {isa = PBXBuildFile; fileRef = 109A0A73274987414D41F7CA /* DepthFrame.swift */; };
+		9E3330760781C57A6C2A4FAD /* DepthCompositor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40417E932DFE7D78B414C598 /* DepthCompositor.swift */; };
+		A15C0B9D9F23998BFBB92E64 /* VideoExporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 990EA188FB9EAE2B4741CF01 /* VideoExporter.swift */; };
+		AB534313D049505A59FB9F96 /* FocusReticleOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F2C57AB00C37CC6791187C2 /* FocusReticleOverlay.swift */; };
+		B62C5B0B0A3963E11D6D09EC /* LookPreset.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B9BFAC34ECCE0621453CC8A /* LookPreset.swift */; };
+		D0A0E79B25AB8D322574E681 /* DepthEstimator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C6D963C57ED48311F100750 /* DepthEstimator.swift */; };
+		E851A895912151DD79D1E236 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = DB5B6EED7552B5697C0D3C48 /* Assets.xcassets */; };
+		FA4E21137EB9E4BC6E4E87B1 /* AudioConductor.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3A407507D7DDAD14D110729 /* AudioConductor.swift */; };
+		FB8B2A480523F6419F648F2F /* RenderModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9016AE648E2006AD6472A019 /* RenderModel.swift */; };
+		FD423E9AD862B93D6D578FCE /* AudioSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B12E651EA620F5F8C90F60E /* AudioSession.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		0F1FA909698B1B73B0C57F0E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2A857C844967B573F3966B5C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A07E52DE26CD50083F9CAE4F;
+			remoteInfo = LeContreJour;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		04608D1700C0BE1B6C140708 /* StudioView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudioView.swift; sourceTree = "<group>"; };
+		0B9BFAC34ECCE0621453CC8A /* LookPreset.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LookPreset.swift; sourceTree = "<group>"; };
+		109A0A73274987414D41F7CA /* DepthFrame.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DepthFrame.swift; sourceTree = "<group>"; };
+		1F86F019715931F7BD796E86 /* Palette.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Palette.swift; sourceTree = "<group>"; };
+		2BBB4C6A0149AF0AE39EFFE3 /* Sample */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Sample; path = LeContreJour/Resources/Sample; sourceTree = SOURCE_ROOT; };
+		349B64992A16923CAE9E2B9E /* ControlsPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ControlsPanel.swift; sourceTree = "<group>"; };
+		40417E932DFE7D78B414C598 /* DepthCompositor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DepthCompositor.swift; sourceTree = "<group>"; };
+		4B1E53A44D93330C73CE9D10 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		4F2C57AB00C37CC6791187C2 /* FocusReticleOverlay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusReticleOverlay.swift; sourceTree = "<group>"; };
+		51F5918A214AC76805009C32 /* VideoFile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoFile.swift; sourceTree = "<group>"; };
+		5FEF54F8BF31A220664664CF /* DepthSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DepthSource.swift; sourceTree = "<group>"; };
+		6C6D963C57ED48311F100750 /* DepthEstimator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DepthEstimator.swift; sourceTree = "<group>"; };
+		8EE5413C2433085A3642FC0A /* PreviewMetalView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreviewMetalView.swift; sourceTree = "<group>"; };
+		9016AE648E2006AD6472A019 /* RenderModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RenderModel.swift; sourceTree = "<group>"; };
+		990EA188FB9EAE2B4741CF01 /* VideoExporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoExporter.swift; sourceTree = "<group>"; };
+		9B12E651EA620F5F8C90F60E /* AudioSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioSession.swift; sourceTree = "<group>"; };
+		A3A407507D7DDAD14D110729 /* AudioConductor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioConductor.swift; sourceTree = "<group>"; };
+		A7C1410E3E42C5A6044686E0 /* LeContreJourTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LeContreJourTests.swift; sourceTree = "<group>"; };
+		B5B7EDA78D672DD80F152E92 /* BedSynth.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BedSynth.swift; sourceTree = "<group>"; };
+		CC7F64560316D645756299D2 /* LeContreJourTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = LeContreJourTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D1628FBC25D95DB6B0DA7D43 /* LeContreJourApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LeContreJourApp.swift; sourceTree = "<group>"; };
+		D60439A2211C3C2A88A85758 /* SpectralAnalyzer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpectralAnalyzer.swift; sourceTree = "<group>"; };
+		DB5B6EED7552B5697C0D3C48 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		DE283309C42008A7D7FD8D55 /* LeContreJour.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = LeContreJour.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E478D4CB240BA701EB926D11 /* Log.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Log.swift; sourceTree = "<group>"; };
+		EE4B0DB93D598B3FBE338D7E /* CinematicVideoSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CinematicVideoSource.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		24EC8A6F2E8D61CA4111A374 /* Render */ = {
+			isa = PBXGroup;
+			children = (
+				40417E932DFE7D78B414C598 /* DepthCompositor.swift */,
+				0B9BFAC34ECCE0621453CC8A /* LookPreset.swift */,
+				8EE5413C2433085A3642FC0A /* PreviewMetalView.swift */,
+				9016AE648E2006AD6472A019 /* RenderModel.swift */,
+			);
+			path = Render;
+			sourceTree = "<group>";
+		};
+		6524DA1A92A4E1F8B290DADE /* App */ = {
+			isa = PBXGroup;
+			children = (
+				D1628FBC25D95DB6B0DA7D43 /* LeContreJourApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		6BC4EF3F7A23C0AB88EEE71A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				DE283309C42008A7D7FD8D55 /* LeContreJour.app */,
+				CC7F64560316D645756299D2 /* LeContreJourTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		7A20AB44F2C7BBDC7D410EF4 /* LeContreJour */ = {
+			isa = PBXGroup;
+			children = (
+				6524DA1A92A4E1F8B290DADE /* App */,
+				A23F6C03F12322354B342AFB /* Audio */,
+				7E577FEC0B230004120E6654 /* Depth */,
+				CAF022D9250E2CACFBF1E181 /* Pipeline */,
+				24EC8A6F2E8D61CA4111A374 /* Render */,
+				C32A47C00F20A1FFE2CCE057 /* Resources */,
+				9284A178F262D31BACBC34C4 /* Util */,
+				CFC71761043F3DFF32DA3D91 /* Views */,
+			);
+			path = LeContreJour;
+			sourceTree = "<group>";
+		};
+		7E577FEC0B230004120E6654 /* Depth */ = {
+			isa = PBXGroup;
+			children = (
+				EE4B0DB93D598B3FBE338D7E /* CinematicVideoSource.swift */,
+				6C6D963C57ED48311F100750 /* DepthEstimator.swift */,
+				109A0A73274987414D41F7CA /* DepthFrame.swift */,
+				5FEF54F8BF31A220664664CF /* DepthSource.swift */,
+			);
+			path = Depth;
+			sourceTree = "<group>";
+		};
+		80AD97A54635C0CD79593E57 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				A7C1410E3E42C5A6044686E0 /* LeContreJourTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		8536F046E34DE851EDB61CAA = {
+			isa = PBXGroup;
+			children = (
+				7A20AB44F2C7BBDC7D410EF4 /* LeContreJour */,
+				80AD97A54635C0CD79593E57 /* Tests */,
+				6BC4EF3F7A23C0AB88EEE71A /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		9284A178F262D31BACBC34C4 /* Util */ = {
+			isa = PBXGroup;
+			children = (
+				E478D4CB240BA701EB926D11 /* Log.swift */,
+				1F86F019715931F7BD796E86 /* Palette.swift */,
+			);
+			path = Util;
+			sourceTree = "<group>";
+		};
+		A23F6C03F12322354B342AFB /* Audio */ = {
+			isa = PBXGroup;
+			children = (
+				A3A407507D7DDAD14D110729 /* AudioConductor.swift */,
+				9B12E651EA620F5F8C90F60E /* AudioSession.swift */,
+				B5B7EDA78D672DD80F152E92 /* BedSynth.swift */,
+				D60439A2211C3C2A88A85758 /* SpectralAnalyzer.swift */,
+			);
+			path = Audio;
+			sourceTree = "<group>";
+		};
+		C32A47C00F20A1FFE2CCE057 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				DB5B6EED7552B5697C0D3C48 /* Assets.xcassets */,
+				4B1E53A44D93330C73CE9D10 /* Info.plist */,
+				2BBB4C6A0149AF0AE39EFFE3 /* Sample */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		CAF022D9250E2CACFBF1E181 /* Pipeline */ = {
+			isa = PBXGroup;
+			children = (
+				990EA188FB9EAE2B4741CF01 /* VideoExporter.swift */,
+				51F5918A214AC76805009C32 /* VideoFile.swift */,
+			);
+			path = Pipeline;
+			sourceTree = "<group>";
+		};
+		CFC71761043F3DFF32DA3D91 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				349B64992A16923CAE9E2B9E /* ControlsPanel.swift */,
+				4F2C57AB00C37CC6791187C2 /* FocusReticleOverlay.swift */,
+				04608D1700C0BE1B6C140708 /* StudioView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A07E52DE26CD50083F9CAE4F /* LeContreJour */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C0EF4D78C2E64968009D24B5 /* Build configuration list for PBXNativeTarget "LeContreJour" */;
+			buildPhases = (
+				CB1F86B82D990CAB2E5ADD8B /* Sources */,
+				8FDDD54FF35F7783D519D55A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LeContreJour;
+			packageProductDependencies = (
+			);
+			productName = LeContreJour;
+			productReference = DE283309C42008A7D7FD8D55 /* LeContreJour.app */;
+			productType = "com.apple.product-type.application";
+		};
+		B761A42DD7AF9E52D7F6E1F9 /* LeContreJourTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8A9C1854B9CF6332C7431122 /* Build configuration list for PBXNativeTarget "LeContreJourTests" */;
+			buildPhases = (
+				A0661890639419AD80B2CF75 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A0ADA07E80AFCBDF155B51C5 /* PBXTargetDependency */,
+			);
+			name = LeContreJourTests;
+			packageProductDependencies = (
+			);
+			productName = LeContreJourTests;
+			productReference = CC7F64560316D645756299D2 /* LeContreJourTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		2A857C844967B573F3966B5C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					A07E52DE26CD50083F9CAE4F = {
+						DevelopmentTeam = 9WZ66DZ69J;
+						ProvisioningStyle = Automatic;
+					};
+					B761A42DD7AF9E52D7F6E1F9 = {
+						DevelopmentTeam = 9WZ66DZ69J;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 0C8BF641A458D76F322757B4 /* Build configuration list for PBXProject "LeContreJour" */;
+			developmentRegion = fr;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				fr,
+			);
+			mainGroup = 8536F046E34DE851EDB61CAA;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 6BC4EF3F7A23C0AB88EEE71A /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A07E52DE26CD50083F9CAE4F /* LeContreJour */,
+				B761A42DD7AF9E52D7F6E1F9 /* LeContreJourTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		8FDDD54FF35F7783D519D55A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E851A895912151DD79D1E236 /* Assets.xcassets in Resources */,
+				5A8FB1BBC0FFF32B1C841831 /* Sample in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A0661890639419AD80B2CF75 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2E0F8C92C74DFFFBABECE408 /* LeContreJourTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CB1F86B82D990CAB2E5ADD8B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FA4E21137EB9E4BC6E4E87B1 /* AudioConductor.swift in Sources */,
+				FD423E9AD862B93D6D578FCE /* AudioSession.swift in Sources */,
+				5D5378ECFBBFECFC7C7A43C4 /* BedSynth.swift in Sources */,
+				7AD14E65229C734B52AC3D89 /* CinematicVideoSource.swift in Sources */,
+				8587F9897C3A76A532F7CA56 /* ControlsPanel.swift in Sources */,
+				9E3330760781C57A6C2A4FAD /* DepthCompositor.swift in Sources */,
+				D0A0E79B25AB8D322574E681 /* DepthEstimator.swift in Sources */,
+				85A6150DB09227E644ABA225 /* DepthFrame.swift in Sources */,
+				33781A7222EAA6DEC3E9864D /* DepthSource.swift in Sources */,
+				AB534313D049505A59FB9F96 /* FocusReticleOverlay.swift in Sources */,
+				7047837D0A35F22D4922872A /* LeContreJourApp.swift in Sources */,
+				42DC7A981E593C76E81FE14C /* Log.swift in Sources */,
+				B62C5B0B0A3963E11D6D09EC /* LookPreset.swift in Sources */,
+				29BAB25C95490423589AD571 /* Palette.swift in Sources */,
+				3D452BFD4B75CE1BFD51BEA2 /* PreviewMetalView.swift in Sources */,
+				FB8B2A480523F6419F648F2F /* RenderModel.swift in Sources */,
+				3AC4A80212A458BEDBC5A29F /* SpectralAnalyzer.swift in Sources */,
+				19DC5817D94C98E0067B5979 /* StudioView.swift in Sources */,
+				A15C0B9D9F23998BFBB92E64 /* VideoExporter.swift in Sources */,
+				78299EC9686461AC8DA36465 /* VideoFile.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A0ADA07E80AFCBDF155B51C5 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A07E52DE26CD50083F9CAE4F /* LeContreJour */;
+			targetProxy = 0F1FA909698B1B73B0C57F0E /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		3E0A861952740C96BB2AA5E2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.jac.LeContreJourTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LeContreJour.app/LeContreJour";
+			};
+			name = Release;
+		};
+		4A6C5B5FBFBB417DF5505BB1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.jac.LeContreJourTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LeContreJour.app/LeContreJour";
+			};
+			name = Debug;
+		};
+		4A8BA5CB96B7FC1FE697E0CE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = LeContreJour/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.jac.LeContreJour;
+				PRODUCT_NAME = LeContreJour;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		5374FE52798B6B91869E6337 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 9WZ66DZ69J;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		B5E5F9764A45ADF8AC25DB72 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = LeContreJour/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.jac.LeContreJour;
+				PRODUCT_NAME = LeContreJour;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F34517EBD4B454C886E280D3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 9WZ66DZ69J;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0C8BF641A458D76F322757B4 /* Build configuration list for PBXProject "LeContreJour" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5374FE52798B6B91869E6337 /* Debug */,
+				F34517EBD4B454C886E280D3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		8A9C1854B9CF6332C7431122 /* Build configuration list for PBXNativeTarget "LeContreJourTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4A6C5B5FBFBB417DF5505BB1 /* Debug */,
+				3E0A861952740C96BB2AA5E2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C0EF4D78C2E64968009D24B5 /* Build configuration list for PBXNativeTarget "LeContreJour" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4A8BA5CB96B7FC1FE697E0CE /* Debug */,
+				B5E5F9764A45ADF8AC25DB72 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 2A857C844967B573F3966B5C /* Project object */;
+}

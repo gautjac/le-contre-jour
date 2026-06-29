@@ -1,0 +1,97 @@
+name: LeContreJour
+options:
+  bundleIdPrefix: com.jac
+  developmentLanguage: fr
+  deploymentTarget:
+    iOS: "26.0"
+  createIntermediateGroups: true
+  groupSortPosition: top
+  generateEmptyDirectories: true
+
+settings:
+  base:
+    # Swift 5 language mode keeps the @Observable + AVFoundation/Metal actor model simple,
+    # matching the rest of the Atelier native stack. The Cinematic-framework depth APIs are
+    # device-leaning and guarded behind @available (iOS 26.0, *) + runtime CNAssetInfo checks,
+    # so the app degrades to estimated/bundled depth on the Simulator and on non-Cinematic clips.
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: "1"
+    # Jac's personal Apple ID team — a stable identifier keeps the code signature steady.
+    DEVELOPMENT_TEAM: 9WZ66DZ69J
+    CODE_SIGN_STYLE: Automatic
+    DEAD_CODE_STRIPPING: YES
+    ENABLE_USER_SCRIPT_SANDBOXING: NO
+    IPHONEOS_DEPLOYMENT_TARGET: "26.0"
+
+targets:
+  LeContreJour:
+    type: application
+    platform: iOS
+    sources:
+      - path: LeContreJour
+        excludes:
+          - "Resources/Sample/**"
+      # Folder reference so the bundled demo scene + depth keep their Sample/ subdirectory,
+      # which StillDepthSource.bundledSample() looks up via `subdirectory:`.
+      - path: LeContreJour/Resources/Sample
+        type: folder
+        buildPhase: resources
+    info:
+      path: LeContreJour/Resources/Info.plist
+      properties:
+        CFBundleDisplayName: Le Contre-jour
+        CFBundleName: LeContreJour
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        CFBundleDevelopmentRegion: fr
+        CFBundleLocalizations: [fr, en]
+        NSHumanReadableCopyright: "© 2026 Jacques Gautreau"
+        UILaunchScreen:
+          UIColorName: LaunchBackground
+        # Picks a Cinematic-mode clip (read its disparity track) and imports an audio bed.
+        NSPhotoLibraryUsageDescription: "Le Contre-jour lit tes vidéos en mode Cinématique pour en extraire la carte de profondeur et en faire un clip musical en relief."
+        NSPhotoLibraryAddUsageDescription: "Le Contre-jour enregistre ton clip de profondeur fini dans ta photothèque."
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        UISupportedInterfaceOrientations~ipad:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationPortraitUpsideDown
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+    settings:
+      base:
+        TARGETED_DEVICE_FAMILY: "1,2"
+        PRODUCT_BUNDLE_IDENTIFIER: com.jac.LeContreJour
+        PRODUCT_NAME: LeContreJour
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+
+  LeContreJourTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: Tests
+    dependencies:
+      - target: LeContreJour
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.jac.LeContreJourTests
+        GENERATE_INFOPLIST_FILE: YES
+
+schemes:
+  LeContreJour:
+    build:
+      targets:
+        LeContreJour: all
+        LeContreJourTests: [test]
+    run:
+      config: Debug
+    test:
+      config: Debug
+      targets:
+        - LeContreJourTests
+    archive:
+      config: Release
